@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UnofficialBugFixes", "UnofficialBugFixes.csproj", "{9A132461-4114-4A8C-848F-93066FE6BD75}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Il2Cpp|Any CPU = Il2Cpp|Any CPU
+		Il2Cpp|x64 = Il2Cpp|x64
+		Mono|Any CPU = Mono|Any CPU
+		Mono|x64 = Mono|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9A132461-4114-4A8C-848F-93066FE6BD75}.Il2Cpp|Any CPU.ActiveCfg = Il2Cpp|Any CPU
+		{9A132461-4114-4A8C-848F-93066FE6BD75}.Il2Cpp|Any CPU.Build.0 = Il2Cpp|Any CPU
+		{9A132461-4114-4A8C-848F-93066FE6BD75}.Il2Cpp|x64.ActiveCfg = Il2Cpp|x64
+		{9A132461-4114-4A8C-848F-93066FE6BD75}.Il2Cpp|x64.Build.0 = Il2Cpp|x64
+		{9A132461-4114-4A8C-848F-93066FE6BD75}.Mono|Any CPU.ActiveCfg = Mono|Any CPU
+		{9A132461-4114-4A8C-848F-93066FE6BD75}.Mono|Any CPU.Build.0 = Mono|Any CPU
+		{9A132461-4114-4A8C-848F-93066FE6BD75}.Mono|x64.ActiveCfg = Mono|x64
+		{9A132461-4114-4A8C-848F-93066FE6BD75}.Mono|x64.Build.0 = Mono|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {645055DA-42F4-49BC-9BAB-970D5BC9770B}
+	EndGlobalSection
+EndGlobal
